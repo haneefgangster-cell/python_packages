@@ -1,0 +1,37 @@
+# --- Byte-compiled / optimized / DLL files ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environments ---
+venv/
+.venv/
+env/
+ENV/
+bin/
+lib/
+
+# --- Distribution / Packaging ---
+dist/
+build/
+*.egg-info/
+.eggs/
+sdist/
+
+# --- Unit test / Coverage reports ---
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+nosetests.xml
+coverage.xml
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints
+
+# --- OS generated files ---
+.DS_Store
+Thumbs.db
+
+# --- Environment variables (Secret keys) ---
+.env
